@@ -1,10 +1,9 @@
 [package]
 name = "collatz_length"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 description = "Calculate the length of the Collatz sequence for a given number"
 license = "MIT OR Apache-2.0"
-homepage = "https://github.com/ellygaytor/collatz"
 repository = "https://github.com/ellygaytor/collatz"
 
 [dependencies]
